@@ -13,9 +13,9 @@ app.use(
   cors({
     origin: [
       "http://localhost:3000", 
-      "https://frontend-cd-livid.vercel.app", 
+      "https://sol9x-frontend-ve4i.vercel.app", 
     ],
-  })
+  })   
 );  
   
 app.use("/api/users",userRoutes);
